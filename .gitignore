@@ -4,5 +4,5 @@
 kubeconfig*
 *.tfstate*
 .terraform/
-./vagrant
+.vagrant/
 secrets/
